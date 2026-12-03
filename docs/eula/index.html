@@ -27,34 +27,25 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--fg);line-height:1.7;font-size:16px;letter-spacing:.004em;
-    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Hiragino Sans","Noto Sans JP",sans-serif;
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",sans-serif;
     -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
   a{color:inherit}
   .wrap{max-width:760px;margin:0 auto;padding:0 28px}
-  .en,.ja{display:none}
-  body.lang-en .en{display:initial} body.lang-ja .ja{display:initial}
-  body.lang-en h1 .en,body.lang-ja h1 .ja,
-  body.lang-en div.en,body.lang-ja div.ja{display:block}
 
   nav{position:sticky;top:0;z-index:30;background:rgba(236,238,240,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:54px;max-width:1040px}
   .brand{display:flex;align-items:center;gap:9px;font-size:15px;text-decoration:none}
     .brand b{font-weight:700} .brand i{font-style:normal;opacity:.72}
-  .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
-  .lang button{background:none;border:0;color:var(--fg3);font:inherit;font-size:12px;padding:4px 12px;cursor:pointer}
-  .lang button.on{background:var(--fg);color:#fff}
 
   header{padding:72px 0 34px;border-bottom:1px solid var(--line)}
   h1{font-size:clamp(30px,5vw,42px);line-height:1.18;letter-spacing:-.02em;font-weight:600}
   .meta{margin-top:14px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.08em;color:var(--fg3)}
-  .jnote{margin-top:18px;font-size:14px;color:var(--fg2)}
 
   main{padding:12px 0 40px}
   section{padding:30px 0;border-bottom:1px solid var(--line)}
   section:last-of-type{border-bottom:0}
   h2{font-size:19px;font-weight:600;letter-spacing:-.01em;margin-bottom:12px}
   h2 .n{color:var(--fg3);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;margin-right:10px;font-weight:400}
-  body.lang-en h2 .en,body.lang-ja h2 .ja{display:inline}
   p{color:var(--fg2);margin-bottom:12px}
   p:last-child{margin-bottom:0}
   strong{color:var(--fg);font-weight:600}
@@ -68,253 +59,129 @@
   @media(max-width:560px){ body{font-size:15px} header{padding:52px 0 28px} }
 </style>
 </head>
-<body class="lang-en">
+<body>
 
 <nav><div class="wrap">
   <a class="brand" href="../"><svg width="22" height="20" viewBox="-2 0 24 22" fill="none" stroke-linecap="round" stroke="#3c4248" aria-hidden="true"><line x1="-1" y1="11" x2="21" y2="11" stroke-opacity=".22" stroke-width=".8"/><path d="M0 13 C4 13 6 19 10 19 C14 19 16 15 20 15" stroke-opacity=".32" stroke-width="1.7"/><path d="M0 9 C4 9 6 3 10 3 C14 3 16 7 20 7" stroke-width="1.7"/></svg><span><b>EQ</b> <i>Mirror</i></span></a>
-  <div class="lang"><button id="btn-en" class="on">EN</button><button id="btn-ja">日本語</button></div>
 </div></nav>
 
 <header><div class="wrap">
-  <h1><span class="en">End User License Agreement</span><span class="ja">使用許諾契約</span></h1>
+  <h1>End User License Agreement</h1>
   <p class="meta">EQ MIRROR · VERSION 2.1 · 2026-10-28</p>
-  <div class="ja jnote"><p><strong>※ 日本語訳は参考です。英語版と齟齬がある場合は、意味の解釈にあたって両方を参照してください。</strong></p></div>
 </div></header>
 
 <main><div class="wrap">
 
 <section id="s1">
-  <h2><span class="n">01</span><span class="en">Agreement</span><span class="ja">本契約への同意</span></h2>
-  <div class="en">
-    <p>By installing or using EQ Mirror ("the Software"), you agree to this License. If you do not agree, do not install or use the Software.</p>
+  <h2><span class="n">01</span>Agreement</h2>
+  <p>By installing or using EQ Mirror ("the Software"), you agree to this License. If you do not agree, do not install or use the Software.</p>
     <p>The Software consists of two plug-ins: <strong>EQ Mirror</strong>, used as a pair of instances placed before and after an equaliser, and <strong>EQ Mirror Dock</strong>, a single instance that loads an equaliser plug-in inside itself. This License covers both.</p>
     <p>The Software is provided by tokyomeltdown ("we", "us"). It is sold through Gumroad, which acts as the merchant of record, and, as they are added, through other stores we authorise. Payment is processed by the store you buy from.</p>
-  </div>
-  <div class="ja">
-    <p>EQ Mirror（以下「本ソフトウェア」）をインストールまたは使用することにより、お客様は本契約に同意したものとみなされます。同意されない場合は、インストール・使用をお控えください。</p>
-    <p>本ソフトウェアは2つのプラグインからなります。イコライザーの前後に1つずつ挿して2つ1組で使う <strong>EQ Mirror</strong> と、イコライザーのプラグインを自身の中に読み込んで1つで使う <strong>EQ Mirror Dock</strong> です。本契約は両方に適用されます。</p>
-    <p>本ソフトウェアは tokyomeltdown が提供し、Merchant of Record である Gumroad のほか、当方が認めた販売店でも順次販売します。決済は、購入した販売店が処理します。</p>
-  </div>
 </section>
 
 <section id="s2">
-  <h2><span class="n">02</span><span class="en">Licence grant</span><span class="ja">使用許諾</span></h2>
-  <div class="en">
-    <p>We grant you a non-exclusive, non-transferable licence to install and use the Software on up to five Macs per licence that you own or control.</p>
+  <h2><span class="n">02</span>Licence grant</h2>
+  <p>We grant you a non-exclusive, non-transferable licence to install and use the Software on up to five Macs per licence that you own or control.</p>
     <p>EQ Mirror is used as a pair of plug-in instances; EQ Mirror Dock is used as a single instance. Any number of either may be used on an activated Mac. One licence key covers both plug-ins: activating either of them on a Mac activates both there, and counts once towards the limit.</p>
     <p>How the five are counted depends on the key. A licence key from Gumroad is checked with Gumroad each time it is activated, and each activation counts towards the five -- including activating again on a Mac already counted, for example after reinstalling macOS, on another user account, or after the Software's licence files were deleted. If you reach the limit on Macs you still use, contact us (section 16). A serial number from another store is checked on your Mac without going online and is not counted; the limit of five Macs applies to it all the same.</p>
     <p>This is a licence, not a sale of the Software itself.</p>
-  </div>
-  <div class="ja">
-    <p>1 ライセンスにつき、お客様が所有または管理する 5 台までの Mac に、本ソフトウェアをインストールし使用する非独占的・譲渡不可の権利を許諾します。</p>
-    <p>EQ Mirror はプラグインを2つ1組で、EQ Mirror Dock は1つで使います。認証済みの Mac では、どちらも使う数に制限はありません。<strong>1つのライセンスキーで両方を使えます。</strong>どちらか一方を認証すると、その Mac では両方が認証され、認証台数は1台として数えます。</p>
-    <p>台数の数え方はキーによって異なります。Gumroad のライセンスキーは、認証のたびに Gumroad で確認され、そのたびに 5 台のうち 1 台として数えます。すでに数えた Mac で認証し直した場合（macOS の入れ直し、別のユーザーアカウント、本ソフトウェアのライセンスファイルを削除したあとなど）も同じです。お使いの Mac で上限に達した場合は、当方にご連絡ください（16. 連絡先）。ほかのストアのシリアル番号は、通信せずにお使いの Mac の中で確認し、台数を数えませんが、5 台までという上限は同じく適用されます。</p>
-    <p>これは使用許諾であり、本ソフトウェアそのものの売買ではありません。</p>
-  </div>
 </section>
 
 <section id="s3">
-  <h2><span class="n">03</span><span class="en">Trial</span><span class="ja">トライアル</span></h2>
-  <div class="en">
-    <p>The Software includes a 14-day trial with full functionality. The trial begins the first time you open the window of either plug-in on your Mac, not when your host scans its plug-ins, and one trial covers both. When the trial expires, the Software stops showing measurements until a valid licence key is entered: curves and spectra are no longer updated, and a notice asks for a licence key. While its window is open, EQ Mirror Dock may still pass a short test signal through its own copy of the loaded equaliser, only to notice when that equaliser's settings are changed and tell your host, so that the project can be saved; nothing it measures is shown. <strong>Audio continues to pass through: unchanged through EQ Mirror, and through the equaliser loaded in EQ Mirror Dock exactly as before.</strong> The trial period is tracked locally on your Mac.</p>
-  </div>
-  <div class="ja">
-    <p>本ソフトウェアには全機能を使える14日間のトライアル期間があります。トライアルは、お使いの Mac でどちらかのプラグインの画面を初めて開いたときに始まり（ホストによるプラグインのスキャンでは始まりません）、両方に共通です。期間終了後は、有効なライセンスキーを入力するまで測定結果を表示しません（カーブとスペクトラムは更新されず、ライセンスキーの入力を促す案内が表示されます）。EQ Mirror Dock は、画面を開いている間、読み込んだイコライザーの設定が変わったことに気づいてホストに伝える（プロジェクトを保存できるようにする）ためだけに、自身の中の複製に短いテスト信号を通すことがあります。測った結果は表示しません。<strong>音声は通過し続けます。EQ Mirror ではそのまま、EQ Mirror Dock では読み込んだイコライザーをこれまでどおり通ります。</strong>期間はお客様の Mac 上でローカルに管理されます。</p>
-  </div>
+  <h2><span class="n">03</span>Trial</h2>
+  <p>The Software includes a 14-day trial with full functionality. The trial begins the first time you open the window of either plug-in on your Mac, not when your host scans its plug-ins, and one trial covers both. When the trial expires, the Software stops showing measurements until a valid licence key is entered: curves and spectra are no longer updated, and a notice asks for a licence key. While its window is open, EQ Mirror Dock may still pass a short test signal through its own copy of the loaded equaliser, only to notice when that equaliser's settings are changed and tell your host, so that the project can be saved; nothing it measures is shown. <strong>Audio continues to pass through: unchanged through EQ Mirror, and through the equaliser loaded in EQ Mirror Dock exactly as before.</strong> The trial period is tracked locally on your Mac.</p>
 </section>
 
 <section id="s4">
-  <h2><span class="n">04</span><span class="en">Restrictions</span><span class="ja">禁止事項</span></h2>
-  <div class="en">
-    <p>You may not:</p>
+  <h2><span class="n">04</span>Restrictions</h2>
+  <p>You may not:</p>
     <ul><li>redistribute, resell, rent, or sublicense the Software</li><li>share your licence key publicly</li><li>decompile, disassemble, or reverse engineer the Software, except where such restriction is prohibited by applicable law</li><li>remove or alter any notices contained in the Software</li></ul>
-  </div>
-  <div class="ja">
-    <ul><li>再配布・再販売・貸与・サブライセンス</li><li>ライセンスキーの公開・共有</li><li>逆コンパイル・逆アセンブル・リバースエンジニアリング（法令により制限が禁じられている場合を除く）</li><li>本ソフトウェア内の表示の削除・改変</li></ul>
-  </div>
 </section>
 
 <section id="s5">
-  <h2><span class="n">05</span><span class="en">Ownership</span><span class="ja">権利の帰属</span></h2>
-  <div class="en">
-    <p>We retain all rights, title, and interest in the Software. The source code is not published. Third-party components remain the property of their owners and are licensed under their own terms (§15).</p>
-  </div>
-  <div class="ja">
-    <p>本ソフトウェアに関する一切の権利は当方に帰属します。ソースコードは公開していません。第三者のコンポーネントは各権利者に帰属し、それぞれのライセンスに従います（§15）。</p>
-  </div>
+  <h2><span class="n">05</span>Ownership</h2>
+  <p>We retain all rights, title, and interest in the Software. The source code is not published. Third-party components remain the property of their owners and are licensed under their own terms (§15).</p>
 </section>
 
 <section id="s6">
-  <h2><span class="n">06</span><span class="en">Your projects and audio</span><span class="ja">お客様のプロジェクトと音声</span></h2>
-  <div class="en">
-    <p>Your projects, recordings, and mixes are yours. We claim no rights over them.</p>
-  </div>
-  <div class="ja">
-    <p>お客様のプロジェクト・録音・ミックスはお客様のものです。当方はいかなる権利も主張しません。</p>
-  </div>
+  <h2><span class="n">06</span>Your projects and audio</h2>
+  <p>Your projects, recordings, and mixes are yours. We claim no rights over them.</p>
 </section>
 
 <section id="s7">
-  <h2><span class="n">07</span><span class="en">What the Software does to your audio</span><span class="ja">本ソフトウェアが音声に対して行うこと</span></h2>
-  <div class="en">
-    <p><strong>EQ Mirror</strong> measures; it does not process. Audio passes through both instances unchanged. Inserting it, bypassing it, or removing it does not change what your session sounds like.</p>
+  <h2><span class="n">07</span>What the Software does to your audio</h2>
+  <p><strong>EQ Mirror</strong> measures; it does not process. Audio passes through both instances unchanged. Inserting it, bypassing it, or removing it does not change what your session sounds like.</p>
     <p><strong>EQ Mirror Dock</strong> passes your audio through the equaliser plug-in you load inside it, and through nothing else: what you hear is that equaliser's output, delayed by the latency the equaliser reports so that your host can keep the track aligned -- also while the Dock is bypassed. If your host sends a block of audio longer than it announced, or while the equaliser inside is being replaced, that block passes through without the equaliser, delayed by the same latency. The same can happen to the first block after playback starts. There may be a click at that point. The Dock adds no processing of its own. With no equaliser loaded, audio passes through unchanged. To measure, the Dock runs a second, silent copy of the loaded equaliser and feeds it test noise; this copy never reaches your audio, but it uses processing power of its own (and, for plug-ins that run on dedicated hardware, resources of that hardware).</p>
     <p>Equalisers you load into EQ Mirror Dock are third-party software. They are not part of the Software, are used under their own licences (which you must hold), and are not supported by us. A plug-in that malfunctions can affect EQ Mirror Dock and your host application. If an equaliser saved in a project cannot be loaded, the Dock keeps its description and settings in the project, so that they are not lost when the project is saved.</p>
     <p>The curves, the tags, and the distortion figures the Software displays are measurements estimated from audio: in EQ Mirror, the audio that passes through it; in EQ Mirror Dock, test noise passed through the copy of the equaliser, at the level of your music. They depend on the material and can be wrong, particularly while a measurement is still settling, on very narrow filters, and at the bottom of the frequency range. <strong>Decisions you make on the basis of these readings are yours.</strong></p>
-  </div>
-  <div class="ja">
-    <p><strong>EQ Mirror</strong> は測定するだけで、処理はしません。<strong>音声は2つのインスタンスをそのまま通過します。</strong>挿しても、バイパスしても、外しても、セッションの音は変わりません。</p>
-    <p><strong>EQ Mirror Dock</strong> は、お客様が中に読み込んだイコライザーのプラグインに音声を通し、それ以外には通しません。聞こえるのはそのイコライザーの出力で、ホストがトラックの位置を揃えられるよう、イコライザーが申告する遅延の分だけ遅れます（Dock をバイパスしている間も同じです）。ホストが申告より長い音声のブロックを送ったときと、中のイコライザーを差し替えている間は、そのブロックはイコライザーを通らずに、同じ遅延の分だけ遅れて通過します。再生を始めた最初のブロックでも同じことが起きることがあります。その箇所でクリック音が出ることがあります。Dock 自体は音声に何の処理も加えません。イコライザーを読み込んでいないときは、音声はそのまま通過します。測定のため、Dock は読み込んだイコライザーの2つ目の複製を音を出さずに動かし、テスト用のノイズを通します。この複製がお客様の音声に混ざることはありませんが、それ自体の処理能力（専用ハードウェアで動くプラグインでは、そのハードウェアの資源）を使います。</p>
-    <p>EQ Mirror Dock に読み込むイコライザーは第三者のソフトウェアです。本ソフトウェアには含まれず、それぞれのライセンス（お客様がお持ちであることが必要です）に従って使用され、当方はサポートしません。不具合のあるプラグインは、EQ Mirror Dock やホストアプリケーションに影響することがあります。プロジェクトに保存されたイコライザーを読み込めない場合、Dock はその記述と設定をプロジェクトに残し、プロジェクトを保存しても失われないようにします。</p>
-    <p>表示されるカーブ・数値タグ・歪みの値は、音声から推定した測定値です（EQ Mirror では通過する音声から、EQ Mirror Dock ではお客様の音楽と同じ大きさのテスト用ノイズをイコライザーの複製に通して）。素材によって変わり、誤ることがあります。とくに測定が落ち着く前、非常に狭いフィルタ、周波数の最低域で誤差が出やすくなります。<strong>これらの値をもとにした判断はお客様の責任で行ってください。</strong></p>
-  </div>
 </section>
 
 <section id="s8">
-  <h2><span class="n">08</span><span class="en">Privacy, files, and network use</span><span class="ja">プライバシー・ファイル・通信</span></h2>
-  <div class="en">
-    <p>The Software runs locally. It does not upload your audio, your project, or anything about your session.</p>
+  <h2><span class="n">08</span>Privacy, files, and network use</h2>
+  <p>The Software runs locally. It does not upload your audio, your project, or anything about your session.</p>
     <p>To form a pair, EQ Mirror reads the name of the track it is inserted on, as provided by your host application. The name is used in memory only; it is not stored or sent anywhere.</p>
     <p>Settings are stored inside your host project by your host application. For EQ Mirror: the window size, which pair an instance belongs to, and, if you have changed it by hand, which half of the pair it is. For EQ Mirror Dock: which equaliser is loaded (its name, format and location on your Mac), that equaliser's own settings as it reports them, and the size of the curve.</p>
     <p>To list the equalisers you can load, EQ Mirror Dock reads the plug-in folders on your Mac (<code>/Library/Audio/Plug-Ins</code> and <code>~/Library/Audio/Plug-Ins</code>): the information files inside each plug-in, without loading them. It loads only the plug-in you choose, and writes nothing there. The Software does not otherwise read or write files on your Mac, except for the licence information described below.</p>
     <p>The only network request the Software makes is to Gumroad's licence verification endpoint, and only when you activate a Gumroad licence key. A serial from another store is checked on your Mac, against a key built into the Software, and activating it makes no network request at all. After activation, the Software works offline. Plug-ins you load into EQ Mirror Dock run inside it and may make network connections of their own, under their own terms; the Software does not.</p>
     <p>Your licence information -- the date your trial began, when the Software last checked it, and, once you enter one, your licence key or serial together with a check value made from it and your Mac's hardware identifier -- is stored locally on your Mac in two files: <code>~/Library/Application Support/tokyomeltdown/EQ Mirror/licence.json</code> and <code>~/Library/Preferences/com.tokyomeltdown.eqmirror.licence.json</code>. The hardware identifier itself is not stored or sent anywhere.</p>
     <p>The Software contains no analytics, telemetry, or crash reporting libraries.</p>
-  </div>
-  <div class="ja">
-    <p>本ソフトウェアはローカルで動作します。<strong>音声・プロジェクト・セッションに関する情報を、どこにもアップロードしません。</strong></p>
-    <p>EQ Mirror は、ペアを組むために、ホストアプリケーションから渡される<strong>挿入先トラックの名前</strong>を読み取ります。名前はメモリ上で使うだけで、保存も送信もしません。</p>
-    <p>設定は、ホストアプリケーションによってお客様のプロジェクトの中に保存されます。EQ Mirror では、ウィンドウの大きさ、どのペアに属するか、前段・後段を手動で変更した場合はその設定。EQ Mirror Dock では、読み込んでいるイコライザー（名前・形式・お客様の Mac 上の場所）、そのイコライザー自身が申告する設定、カーブの大きさです。</p>
-    <p>EQ Mirror Dock は、読み込めるイコライザーの一覧を作るために、お客様の Mac のプラグインフォルダ（<code>/Library/Audio/Plug-Ins</code> と <code>~/Library/Audio/Plug-Ins</code>）にある各プラグインの情報ファイルを、プラグインを読み込まずに読み取ります。読み込むのはお客様が選んだプラグインだけで、そこに書き込むことはありません。下記のライセンス情報を除き、本ソフトウェアがお客様の Mac 上のファイルを読み書きすることはありません。</p>
-    <p>本ソフトウェアが行う唯一の通信は、<strong>Gumroad のライセンスキーを認証するときの Gumroad の検証エンドポイントへのリクエストのみ</strong>です。ほかの販売店のシリアルは、本ソフトウェアに組み込まれた鍵を使ってお客様の Mac 上で確認され、<strong>認証の際に一切通信しません。</strong>認証後はオフラインで動作します。EQ Mirror Dock に読み込んだプラグインはその中で動き、それぞれの条件のもとで独自に通信することがありますが、本ソフトウェア自体は通信しません。</p>
-    <p>ライセンス情報（トライアルの開始日、本ソフトウェアが最後に確認した日時、そしてキーを入力した場合はそのライセンスキーまたはシリアルと、それとお客様の Mac のハードウェア識別子から作った照合用の値）は、お客様の Mac 上の次の2つのファイルにローカルに保存されます: <code>~/Library/Application Support/tokyomeltdown/EQ Mirror/licence.json</code> と <code>~/Library/Preferences/com.tokyomeltdown.eqmirror.licence.json</code>。ハードウェア識別子そのものは、保存も送信もされません。</p>
-    <p>解析・計測・クラッシュレポートのライブラリは一切含みません。</p>
-  </div>
 </section>
 
 <section id="s9">
-  <h2><span class="n">09</span><span class="en">No warranty</span><span class="ja">無保証</span></h2>
-  <div class="en">
-    <p>The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose, accuracy of measurement, and non-infringement.</p>
+  <h2><span class="n">09</span>No warranty</h2>
+  <p>The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to merchantability, fitness for a particular purpose, accuracy of measurement, and non-infringement.</p>
     <p>We do not warrant that the Software will be error-free or that it will work with every host application, plug-in, macOS version, or configuration.</p>
     <p><strong>This section does not limit any rights you have under consumer protection law that cannot be waived.</strong></p>
-  </div>
-  <div class="ja">
-    <p>本ソフトウェアは現状有姿で提供され、商品性・特定目的への適合性・<strong>測定の正確性</strong>・第三者の権利を侵害しないことを含め、明示黙示を問わずいかなる保証も行いません。</p>
-    <p>エラーがないこと、また、あらゆるホストアプリケーション・プラグイン・macOS バージョン・環境で動作することを保証しません。</p>
-    <p><strong>本条は、消費者保護法令上、放棄できない権利を制限するものではありません。</strong></p>
-  </div>
 </section>
 
 <section id="s10">
-  <h2><span class="n">10</span><span class="en">Limitation of liability</span><span class="ja">責任の制限</span></h2>
-  <div class="en">
-    <p>To the extent permitted by applicable law, our total liability arising out of or relating to the Software is limited to the amount you paid for it.</p>
+  <h2><span class="n">10</span>Limitation of liability</h2>
+  <p>To the extent permitted by applicable law, our total liability arising out of or relating to the Software is limited to the amount you paid for it.</p>
     <p>We are not liable for lost data, lost projects, lost profits, or other indirect or consequential damages.</p>
     <p><strong>This section does not exclude liability that cannot be excluded under applicable law.</strong></p>
-  </div>
-  <div class="ja">
-    <p>適用される法令が許す範囲において、本ソフトウェアに関する当方の責任の総額は、お客様が支払った金額を上限とします。</p>
-    <p>データ・プロジェクトの消失、逸失利益、その他の間接的・結果的な損害について責任を負いません。</p>
-    <p><strong>法令上排除できない責任を排除するものではありません。</strong></p>
-  </div>
 </section>
 
 <section id="s11">
-  <h2><span class="n">11</span><span class="en">Refunds</span><span class="ja">返金</span></h2>
-  <div class="en">
-    <p>Sales are final. This is stated at the point of purchase. If you bought from another store, its refund policy applies instead, and any refund is made by that store. If a purchase is refunded, the licence that came with it ends. The 14-day trial exists so that you can fully evaluate the Software before paying.</p>
+  <h2><span class="n">11</span>Refunds</h2>
+  <p>Sales are final. This is stated at the point of purchase. If you bought from another store, its refund policy applies instead, and any refund is made by that store. If a purchase is refunded, the licence that came with it ends. The 14-day trial exists so that you can fully evaluate the Software before paying.</p>
     <p><strong>Statutory rights that cannot be waived are unaffected.</strong> Where a refund is required by law, or where Gumroad's own policy applies, those apply.</p>
-  </div>
-  <div class="ja">
-    <p><strong>返金は行いません。</strong> これは購入時にも明示しています。ほかの販売店で購入した場合は、代わりにその販売店の返金規定が適用され、返金はその販売店が行います。返金された購入に付いていたライセンスは終了します。支払う前に十分に評価いただけるよう、14日間のトライアルを用意しています。</p>
-    <p><strong>法令上放棄できない権利には影響しません。</strong> 法令により返金が必要な場合、または Gumroad 自身のポリシーが適用される場合は、それらに従います。</p>
-  </div>
 </section>
 
 <section id="s12">
-  <h2><span class="n">12</span><span class="en">Termination</span><span class="ja">契約の終了</span></h2>
-  <div class="en">
-    <p>This licence ends if you breach it. On termination you must stop using the Software and remove it from your Macs.</p>
+  <h2><span class="n">12</span>Termination</h2>
+  <p>This licence ends if you breach it. On termination you must stop using the Software and remove it from your Macs.</p>
     <p>We may withdraw a serial that has been shared publicly or obtained without paying for it. Later versions of the Software will no longer accept it. If this affects a serial you bought, contact us and we will replace it.</p>
-  </div>
-  <div class="ja">
-    <p>本契約に違反した場合、使用許諾は終了します。終了後は使用を停止し、お客様の Mac から削除してください。</p>
-    <p>一般に公開されたシリアルや、代金を払わずに入手されたシリアルは、当方が無効にすることがあります。その場合、以後のバージョンの本ソフトウェアはそのシリアルを受け付けません。お客様が購入したシリアルが対象になった場合は、ご連絡いただければ差し替えます。</p>
-  </div>
 </section>
 
 <section id="s13">
-  <h2><span class="n">13</span><span class="en">Changes</span><span class="ja">変更</span></h2>
-  <div class="en">
-    <p>We may update the Software and this License. Continued use of a new version after an update constitutes acceptance of the then-current License. Existing licence keys remain valid across versions, except a serial withdrawn under section 12.</p>
-  </div>
-  <div class="ja">
-    <p>本ソフトウェアおよび本契約は更新されることがあります。更新後のバージョンを継続して使用した場合、その時点の契約に同意したものとみなされます。<strong>既存のライセンスキーはバージョンをまたいで有効です。</strong>ただし §12 により無効にしたシリアルを除きます。</p>
-  </div>
+  <h2><span class="n">13</span>Changes</h2>
+  <p>We may update the Software and this License. Continued use of a new version after an update constitutes acceptance of the then-current License. Existing licence keys remain valid across versions, except a serial withdrawn under section 12.</p>
 </section>
 
 <section id="s14">
-  <h2><span class="n">14</span><span class="en">Governing law</span><span class="ja">準拠法</span></h2>
-  <div class="en">
-    <p>This License is governed by the laws of Japan. <strong>This does not deprive you of the protection of mandatory consumer law in your country of residence.</strong></p>
-  </div>
-  <div class="ja">
-    <p>本契約は日本法に準拠します。<strong>お客様の居住国における強行的な消費者保護法令による保護を奪うものではありません。</strong></p>
-  </div>
+  <h2><span class="n">14</span>Governing law</h2>
+  <p>This License is governed by the laws of Japan. <strong>This does not deprive you of the protection of mandatory consumer law in your country of residence.</strong></p>
 </section>
 
 <section id="s15">
-  <h2><span class="n">15</span><span class="en">Third-party components</span><span class="ja">第三者コンポーネント</span></h2>
-  <div class="en">
-    <p>The Software is built with the JUCE framework and includes the following third-party components. Each is the property of its respective owner and is used under its own licence. The full notices are provided in the file <a href="THIRD_PARTY_NOTICES.txt">THIRD_PARTY_NOTICES.txt</a> that accompanies the Software.</p>
+  <h2><span class="n">15</span>Third-party components</h2>
+  <p>The Software is built with the JUCE framework and includes the following third-party components. Each is the property of its respective owner and is used under its own licence. The full notices are provided in the file <a href="THIRD_PARTY_NOTICES.txt">THIRD_PARTY_NOTICES.txt</a> that accompanies the Software.</p>
     <ul><li>HarfBuzz — Old MIT licence</li><li>SheenBidi — Apache License 2.0</li><li>The Independent JPEG Group's JPEG software — IJG licence. <em>This software is based in part on the work of the Independent JPEG Group.</em></li><li>libpng — libpng licence</li><li>zlib — zlib licence</li><li>Audio Unit SDK (Audio Unit versions only) — Apache License 2.0</li><li>VST 3 SDK (the VST3 version of EQ Mirror, and every version of EQ Mirror Dock, which uses it to load VST3 plug-ins) — MIT licence, Copyright (c) 2025 Steinberg Media Technologies GmbH</li><li>AAX SDK (AAX version only) — used under the Avid AAX SDK License Agreement, Copyright (c) Avid Technology, Inc.</li></ul>
     <p>VST is a registered trademark of Steinberg Media Technologies GmbH. Audio Units is a trademark of Apple Inc. Pro Tools and AAX are trademarks or registered trademarks of Avid Technology, Inc. in the U.S. and other countries. Other product names are trademarks of their respective owners and are used for identification only.</p>
-  </div>
-  <div class="ja">
-    <p>本ソフトウェアは JUCE フレームワークで作られており、以下の第三者コンポーネントを含みます。各コンポーネントは各権利者に帰属し、それぞれのライセンスに従って使用しています。全文は本ソフトウェアに同梱の <a href="THIRD_PARTY_NOTICES.txt">THIRD_PARTY_NOTICES.txt</a> に記載しています。</p>
-    <ul><li>HarfBuzz — Old MIT licence</li><li>SheenBidi — Apache License 2.0</li><li>The Independent JPEG Group's JPEG software — IJG licence. <em>This software is based in part on the work of the Independent JPEG Group.</em></li><li>libpng — libpng licence</li><li>zlib — zlib licence</li><li>Audio Unit SDK (Audio Unit versions only) — Apache License 2.0</li><li>VST 3 SDK (the VST3 version of EQ Mirror, and every version of EQ Mirror Dock, which uses it to load VST3 plug-ins) — MIT licence, Copyright (c) 2025 Steinberg Media Technologies GmbH</li><li>AAX SDK (AAX version only) — used under the Avid AAX SDK License Agreement, Copyright (c) Avid Technology, Inc.</li></ul>
-    <p><em>本ソフトウェアの一部は Independent JPEG Group の成果に基づいています。</em></p>
-    <p>VST は Steinberg Media Technologies GmbH の登録商標です。Audio Units は Apple Inc. の商標です。Pro Tools および AAX は、米国およびその他の国における Avid Technology, Inc. の商標または登録商標です。その他の製品名は各社の商標であり、識別のためにのみ使用しています。</p>
-  </div>
 </section>
 
 <section id="s16">
-  <h2><span class="n">16</span><span class="en">Contact</span><span class="ja">連絡先</span></h2>
-  <div class="en">
-    <p>tokyomeltdown.ai@gmail.com</p>
-  </div>
-  <div class="ja">
-    <p>tokyomeltdown.ai@gmail.com</p>
-  </div>
+  <h2><span class="n">16</span>Contact</h2>
+  <p>tokyomeltdown.ai@gmail.com</p>
 </section>
 
 </div></main>
 
 <footer><div class="wrap">
-  <a href="../"><span class="en">EQ Mirror</span><span class="ja">EQ Mirror</span></a>
-  <a href="THIRD_PARTY_NOTICES.txt"><span class="en">Third-party notices</span><span class="ja">第三者ライセンス表記</span></a>
-  <a href="mailto:tokyomeltdown.ai@gmail.com?subject=EQ%20Mirror%20support"><span class="en">Support</span><span class="ja">サポート</span></a>
+  <a href="../">EQ Mirror</a>
+  <a href="THIRD_PARTY_NOTICES.txt">Third-party notices</a>
+  <a href="mailto:tokyomeltdown.ai@gmail.com?subject=EQ%20Mirror%20support">Support</a>
   <p style="margin-top:16px">© 2026 tokyomeltdown</p>
 </div></footer>
-
-<script>
-(function(){
-  function setLang(l){
-    document.body.className='lang-'+l;
-    document.documentElement.lang=l;
-    document.getElementById('btn-en').classList.toggle('on',l==='en');
-    document.getElementById('btn-ja').classList.toggle('on',l==='ja');
-    try{localStorage.setItem('eqmirror-lang',l);}catch(e){}
-  }
-  document.getElementById('btn-en').onclick=function(){setLang('en')};
-  document.getElementById('btn-ja').onclick=function(){setLang('ja')};
-  var saved=null;
-  try{saved=localStorage.getItem('eqmirror-lang');}catch(e){}
-  // ?lang=en or ?lang=ja wins, so a link can be shared in a given language.
-  var asked=(location.search.match(/[?&]lang=(en|ja)/)||[])[1];
-  setLang(asked || saved || ((navigator.language||'').indexOf('ja')===0?'ja':'en'));
-})();
-</script>
 </body>
 </html>
