@@ -1,6 +1,6 @@
 # EQ Mirror
 
-**Analog, made visible.**
+**The curve your EQ is really applying, measured from the sound.**
 
 Put one EQ Mirror before your EQ and one after it, and you'll see the curve your EQ is actually applying. There's nothing to set up. Or load your EQ inside **EQ Mirror Dock** and see its curve from a single instance.
 
